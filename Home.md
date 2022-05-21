@@ -15,5 +15,15 @@
 * # Add new leader
    ### Adding a new leader by name and email, and automatic password, UserName generation
 ![AddLeader](https://user-images.githubusercontent.com/86664682/169663606-e20f301e-2627-4fd6-a2e8-ce7f642b0b04.png)
+* # Add task 
+![Add](https://user-images.githubusercontent.com/86664682/169664089-58698c02-c931-4e83-9e39-896da55b567c.png)
+
+     ### There are Two types of task
+      1. NLP
+![nlp](https://user-images.githubusercontent.com/86664682/169663962-e2247ef2-f1b8-469e-9a90-7f4482ab8281.png)
+      2. Image 
+![image](https://user-images.githubusercontent.com/86664682/169664039-b6a3326a-08b2-43c4-912c-a6fada1213f9.png)
+
+
 
 
