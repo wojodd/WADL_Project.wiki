@@ -42,7 +42,27 @@
 ![add ann](https://user-images.githubusercontent.com/86664682/169665383-0714cce6-1a95-42bf-a4da-5794a90a19d0.png)
 * # Assigning Task
    ### select a task and assigning to selected annotator 
-![image](https://user-images.githubusercontent.com/86664682/169665417-3b6fbd8f-e641-4210-9f25-5528f22ab1a4.png)
+![Assign](https://user-images.githubusercontent.com/86664682/169665417-3b6fbd8f-e641-4210-9f25-5528f22ab1a4.png)
+* # Annotator page 
+  ### Annotator has 3 tasks which is:
+   ###  1. new Task
+   ###  2. Draft
+   ###  3. Score
+![Ann](https://user-images.githubusercontent.com/86664682/169665595-7ae4acf0-01d2-4e88-9e3d-d8aa80302517.png)
+* # New Task page 
+  ### 1. Post level task:
+![Annotation_pot](https://user-images.githubusercontent.com/86664682/169665674-f9a30985-9545-42ce-8773-a4c157e42aea.png)
+  ### select annotation tag and submit to save as xml file
+![xml post8](https://user-images.githubusercontent.com/86664682/169665717-a715305a-4f65-41ad-bda8-e47e76ab6c69.png)
+  ### 2. Image level task:
+![Image](https://user-images.githubusercontent.com/86664682/169665750-ddbfa19f-362f-4268-aa80-78e115be648e.png)
+  ### select annotation tag and submit to save as xml file
+![لقطة الشاشة 2022-05-11 172908](https://user-images.githubusercontent.com/86664682/169665755-4164f0ce-ceb4-4223-86fa-50ebff33ceb2.png)
+
+
+
+
+
 
 
 
