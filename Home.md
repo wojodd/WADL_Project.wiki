@@ -37,6 +37,14 @@
    ###  3. Inter-annotator agreement
 
 ![leader](https://user-images.githubusercontent.com/86664682/169665250-1bc77fab-a14a-40a1-bf74-adb1fb968969.png)
+* # Add new annotator
+   ### Adding a new annotator by name and email, and automatic password, UserName generation
+![add ann](https://user-images.githubusercontent.com/86664682/169665383-0714cce6-1a95-42bf-a4da-5794a90a19d0.png)
+* # Assigning Task
+   ### select a task and assigning to selected annotator 
+![image](https://user-images.githubusercontent.com/86664682/169665417-3b6fbd8f-e641-4210-9f25-5528f22ab1a4.png)
+
+
 
 
 
