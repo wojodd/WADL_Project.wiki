@@ -25,6 +25,14 @@
       2. Image 
   ![image](https://user-images.githubusercontent.com/86664682/169664039-b6a3326a-08b2-43c4-912c-a6fada1213f9.png)
 
+* # Show current leader
+  ### To edit or delete Leader  
+![show](https://user-images.githubusercontent.com/86664682/169664253-bf42d8bb-a28a-4887-a199-1c184d02ab1a.png)
+
+
+
+
+
 
 
 
