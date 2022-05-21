@@ -28,6 +28,16 @@
 * # Show current leader
   ### To edit or delete Leader  
 ![show](https://user-images.githubusercontent.com/86664682/169664253-bf42d8bb-a28a-4887-a199-1c184d02ab1a.png)
+* # Leader page 
+  ### Leader has 5 tasks which is:
+   ###  1. Add a new Annotator
+   ###  2. Assign task
+   ###  3. Review the tasks
+   ###  4. Monitor
+   ###  3. Inter-annotator agreement
+
+![leader](https://user-images.githubusercontent.com/86664682/169665250-1bc77fab-a14a-40a1-bf74-adb1fb968969.png)
+
 
 
 
