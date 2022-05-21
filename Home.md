@@ -18,7 +18,7 @@
 * # Add task 
 ![Add](https://user-images.githubusercontent.com/86664682/169664089-58698c02-c931-4e83-9e39-896da55b567c.png)
 
-     ### There are Two types of task
+  ### There are Two types of task:
        1. NLP
   ![nlp](https://user-images.githubusercontent.com/86664682/169663962-e2247ef2-f1b8-469e-9a90-7f4482ab8281.png)
 
